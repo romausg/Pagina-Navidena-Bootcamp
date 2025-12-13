@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(#0a2342, #001f3f);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Encabezado */
+header {
+    padding: 40px 20px;
+}
+
+h1 {
+    color: gold;
+    font-size: 42px;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* Árbol de Navidad */
+.arbol {
+    width: 180px;
+    display: block;
+    margin: 30px auto;
+    position: relative;
+    z-index: 2;
+    filter: drop-shadow(0 0 10px rgba(0,0,0,0.5));
+}
+
+/* Mensaje */
+.mensaje {
+    background-color: rgba(255,255,255,0.1);
+    width: 70%;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* ❄️ NIEVE ❄️ */
+.nieve {
+    position: fixed;
+    top: -10px;
+    background-color: white;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: caer 5s linear;
+    z-index: 1;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(100vh);
+    }
+}
