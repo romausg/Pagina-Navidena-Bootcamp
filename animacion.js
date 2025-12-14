@@ -1,20 +1,19 @@
 setInterval(() => {
-    crearNieve();
+    crearCopo();
 }, 300);
 
-function crearNieve() {
+function crearCopo() {
     const copo = document.createElement("div");
     copo.classList.add("nieve");
+    copo.innerHTML = "❄";
 
     copo.style.left = Math.random() * window.innerWidth + "px";
-
-    const tamaño = Math.random() * 6 + 4;
-    copo.style.width = tamaño + "px";
-    copo.style.height = tamaño + "px";
+    copo.style.animationDuration = Math.random() * 3 + 4 + "s";
+    copo.style.fontSize = Math.random() * 10 + 12 + "px";
 
     document.body.appendChild(copo);
 
     setTimeout(() => {
         copo.remove();
-    }, 5000);
+    }, 7000);
 }
